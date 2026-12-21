@@ -1,0 +1,3 @@
+numbers = [10, 24, 76, 23, 12]
+largest = max(numbers)
+print(largest)  
