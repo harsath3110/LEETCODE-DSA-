@@ -1,0 +1,13 @@
+numbers = [10, 20, 4, 45, 99, 99]
+
+first = numbers[0]
+second = None
+
+for n in numbers[1:]:
+    if n > first:
+        second = first
+        first = n
+    elif n != first and (second is None or n > second):
+        second = n
+
+print(second)  
